@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    height: 75px;
+    background-color: rgb(7, 7, 67);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+#hand{
+    height: 150px;
+    width: 150px;
+    border: 6px solid transparent;
+    background-color: aquamarine;
+    margin: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+#hand:hover{
+    border: 6px solid black;
+}
+.rock{
+    background-image:url(rock_img.jpeg) ;
+    background-size: cover;
+}
+.paper{
+    background-image:url(paper_img.jpeg) ;
+    background-size: cover;
+}
+.scissor{
+    background-image:url(scissors_img.png) ;
+    background-size: cover;
+}
+.score-board{
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.score{
+    font-size: 15px;
+    margin: 30px;
+}
+.user-score{
+    font-size: 30px;
+}
+.comp-score{
+    font-size: 30px;
+}
+.msg-container{
+    text-align: center;
+}
+.msg{
+    font-size: 30px;
+    background-color: rgb(2, 10, 26);
+    color: whitesmoke; 
+    display: inline;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
